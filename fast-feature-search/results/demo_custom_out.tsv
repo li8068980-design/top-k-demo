@@ -1,0 +1,5 @@
+query_id	rank	ref_id	overlap
+LIVE_Q	1	R0000001	2
+LIVE_Q	2	R0000004	2
+LIVE_Q	3	R0000002	1
+LIVE_Q	4	R0000003	1
